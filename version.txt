@@ -1,0 +1,4 @@
+versionName=1.0.0
+apkUrl=https://github.com/Fl-project123/ujianku-releases/raw/main/ujianku.apk
+changelog=Rilis pertama
+force=false

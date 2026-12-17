@@ -1,4 +1,4 @@
-versionName=1.0.0
+versionName=1.0.1
 apkUrl=https://github.com/Fl-project123/ujianku-releases/raw/main/ujianku.apk
-changelog=Rilis pertama
+changelog=UI baru, fitur baru: ekspor pdf soal maupun kunci jawaban,buat lembar jawab pdf.
 force=false
